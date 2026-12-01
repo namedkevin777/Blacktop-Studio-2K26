@@ -55,3 +55,9 @@ NOTES
 - To remove everything: Settings > Apps > Blacktop Studio > Uninstall (or the "Uninstall"
   shortcut in the Start menu). It puts the game back to original and can keep your outfits.
 - Use at your own risk. Do not use online.
+
+## License / Licença
+
+Copyright (C) 2026 namedkevin777
+
+Licensed under the GNU General Public License v3.0 (see `LICENSE`). The license covers the code in this repository only and grants no rights to NBA 2K26 or any 2K / NBA content, names or trademarks. NBA 2K26 is a trademark of Take-Two Interactive / 2K. Fan-made, non-commercial.
