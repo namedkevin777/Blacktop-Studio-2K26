@@ -1,0 +1,203 @@
+{
+ "6 - Compressao Nike branca + bermuda Jordan branca e preta": {
+  "top": "compressionshirt_full_ls_nike_swoosh_wht",
+  "bottom": "basketball_shorts_classic_retro_jordan_mesh_whtblk",
+  "bag": "backpack_turtleshell_leather_blkwht",
+  "acc": [
+   "facemask_clear"
+  ],
+  "tenis": 5010,
+  "tenis_cor": "7b75eeeb"
+ },
+ "7 - Regata Jordan preta + compressao manga longa + bermuda Jordan preta": {
+  "top": "jersey_basketball_classic_u_jordan_jumpman_blk",
+  "bottom": "basketball_shorts_classic_retro_jordan_23_blk",
+  "under": "compressionshirt_full_ls_solid_blk"
+ },
+ "9 - Moletom camo azul Denim Tears + jeans True Religion preto": {
+  "top": "hoodie_zipcls_denimtears_floral_camo_blu",
+  "bottom": "jeans_chain_truereligion_1_blk",
+  "under": "tshirt_ss_solid_wht"
+ },
+ "10 - Camisa Jordan untucked preta + jeans claro com corrente": {
+  "top": "bdshirt_ss_untucked_jordan_knit_blk",
+  "bottom": "jeans_chain_truereligion_ripped_1_blult"
+ },
+ "11 - Regata Bulls vermelha 9 + compressao branca curta + jeans True Religion logos": {
+  "top": "jersey_basketball_nike_u_003_current_core_away_09_nikola_vucevic",
+  "bottom": "jeans_chain_truereligion_logos_1_blu",
+  "under": "compressionshirt_full_ss_solid_wht",
+  "acc": [
+   "watch_oneknob_metal_gld_left",
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "necklace_gld",
+   "sunglasses_wayfarer_blk"
+  ]
+ },
+ "12 - Balenciaga varsity couro vermelha e preta + calca larga preta Balenciaga": {
+  "top": "jacket_varsity_balenciaga_nba_leather_redblk",
+  "bottom": "sweats_wide_balenciaga_nba_blk",
+  "tenis": 5010,
+  "tenis_cor": "65533dfe",
+  "acc": [
+   "hat_beanie_solid_red",
+   "ring_band_gld_left",
+   "ring_band_gld_right"
+  ]
+ },
+ "13 - Balenciaga hoquei preta + short Jordan preto e vermelho": {
+  "top": "shirt_hockey_balenciaga_nba_stripes_blkred",
+  "bottom": "basketball_shorts_classic_retro_jordan_mesh_blkred",
+  "acc": [
+   "necklace_gld",
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "facemask_solid_blk"
+  ],
+  "tenis": 5010,
+  "tenis_cor": "1fad4ff5"
+ },
+ "16 - Moletom Sp5der azul (nao tem verde) + jeans True Religion preto": {
+  "top": "hoodie_pullover_sp5der_web_blu",
+  "bottom": "jeans_chain_truereligion_1_blk",
+  "tenis": 5253,
+  "tenis_cor": "088c85a6"
+ },
+ "19 - Camisa customizada (2K Championship East) + short Jordan azul palmeiras": {
+  "top": "tshirt_ss_2kchampionship_conference_east_wht",
+  "bottom": "basketball_shorts_classic_retro_jordan_palmtree_blult"
+ },
+ "21 - Jaqueta jeans True Religion oncinha preta + short Jordan branco e preto": {
+  "top": "jacket_denim_truereligion_leopard_blk",
+  "bottom": "jeans_chain_solid_wht",
+  "under": "tshirt_ss_solid_wht",
+  "bag": "backpack_flat_jordan_23_wht",
+  "acc": [
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "hat_beanie_jordan_airtag_wht"
+  ],
+  "tenis": 7641,
+  "tenis_cor": "8ea96530"
+ },
+ "22 - Jaqueta de couro rosa + jeans True Religion": {
+  "top": "jacket_leather_solid_pnk",
+  "bottom": "jeans_nochain_truereligion_dirty_2_blu",
+  "under": "tshirt_ss_solid_wht",
+  "bag": "backpack_panda_fabric_pnk",
+  "acc": [
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "hat_beanie_animal_zebra_blkpnk"
+  ],
+  "tenis": 5111,
+  "tenis_cor": "ad802568"
+ },
+ "23 - Jaqueta Jordan Jumpman branca + calca Balenciaga listrada": {
+  "top": "jacket_warmup_up_jordan_jumpman_wht",
+  "bottom": "sweats_wide_balenciaga_nba_stripes_blkwht",
+  "tenis": 5010,
+  "tenis_cor": "65533dfe",
+  "bag": "backpack_flat_jordan_23_wht",
+  "under": "tshirt_ss_solid_wht"
+ },
+ "24 - Varsity Jordan GOAT vermelha + short Nike digital branco": {
+  "top": "jacket_varsity_jordan_goat_red",
+  "bottom": "basketball_shorts_classic_retro_nike_digital_wht",
+  "tenis": 5003,
+  "tenis_cor": "9e931288",
+  "acc": [
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "facemask_solid_blk"
+  ]
+ },
+ "25 - Jaqueta de treino Jordan bolinhas preta + jeans reto True Religion": {
+  "top": "jacket_track_jordan_dots_blk",
+  "bottom": "jeans_straight_truereligion_ripped_1_blu",
+  "acc": [
+   "hat_beanie_solid_blk"
+  ],
+  "under": "tshirt_ss_solid_wht"
+ },
+ "26 - Camiseta Balenciaga mesh vermelha e branca + short Jordan preto e vermelho": {
+  "top": "tshirt_ss_oversize_balenciaga_nba_mesh_redwht",
+  "bottom": "basketball_shorts_classic_retro_jordan_mesh_redwht",
+  "acc": [
+   "watch_tissot_supersport_blkblk_left",
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "glove_solid_blk_left",
+   "glove_solid_blk_right",
+   "hat_beanie_animal_zebra_blkred"
+  ],
+  "tenis": 5010,
+  "tenis_cor": "65533dfe"
+ },
+ "29 - Camiseta Hellstar preta + jeans True Religion cracking": {
+  "top": "tshirt_ss_oversize_hellstar_worn_blk",
+  "bottom": "jeans_chain_truereligion_cracking_1_blu",
+  "acc": [
+   "watch_oneknob_metal_gld_left",
+   "ring_band_gld_left",
+   "ring_band_gld_right",
+   "necklace_double_gld"
+  ]
+ },
+ "30 - Camiseta La France drip branca + calca larga Balenciaga preta": {
+  "top": "jersey_basketball_classic_tri_004_2004_core_away_23_lebron_james",
+  "bottom": "sweats_wide_balenciaga_nba_blk",
+  "under": "compressionshirt_full_ls_adidas_logo_stripes_diagonal_blkwht",
+  "bag": "backpack_flat_2kplaynowonline_leather_blk",
+  "acc": [
+   "glove_solid_blk_left",
+   "glove_solid_blk_right",
+   "hat_beanie_animal_zebra_blkred"
+  ],
+  "tenis": 5003,
+  "tenis_cor": "c53b17dd"
+ },
+ "31 - Compressao adidas branca manga curta + calca Balenciaga listrada": {
+  "top": "compressionshirt_full_ss_adidas_logo_stripes_diagonal_wht",
+  "bottom": "sweats_wide_balenciaga_nba_stripes_blkwht",
+  "acc": [
+   "watch_tissot_supersport_blkblk_left",
+   "facemask_solid_blk"
+  ]
+ },
+ "32 - Regata branca lisa + jeans branca + mochila branca": {
+  "top": "tanktop_solid_wht",
+  "bottom": "jeans_chain_solid_wht",
+  "bag": "backpack_flat_jordan_23_wht",
+  "acc": [
+   "facemask_2kevents_proam_s6_wht"
+  ],
+  "tenis": 7641,
+  "tenis_cor": "8ea96530"
+ },
+ "33 - hellstar + compressão": {
+  "top": "jersey_basketball_classic_u_back_jordan_jumpman_blk",
+  "bottom": "basketball_shorts_classic_hellstar_flame_blk",
+  "under": "compressionshirt_full_ls_2kleague_logos_blk",
+  "bag": "backpack_panda_fabric_blk",
+  "acc": [
+   "ring_fifth_championship_015_lal_right",
+   "ring_fifth_championship_015_lal_left",
+   "hat_racecar_solid_blk"
+  ],
+  "tenis": 7618
+ },
+ "34 - la france hoodie": {
+  "top": "jacket_quilted_lafrance_oneofone_red",
+  "bottom": "sweats_wide_balenciaga_nba_stripes_blkwht",
+  "under": "compressionshirt_full_ss_solid_wht",
+  "acc": [
+   "acc_fingertape_ring_solid_blk_left",
+   "acc_fingertape_ring_solid_blk_right",
+   "facemask_2kevents_proam_s3_red"
+  ],
+  "tenis": 7618,
+  "tenis_cor": "c423182f"
+ }
+}

@@ -1,0 +1,56 @@
+﻿BLACKTOP STUDIO v1.0 - NBA 2K26 (PC / Steam)
+=============================================
+(English: README.txt)
+
+Menu por cima do jogo (tecla F8) para escolher, no Blacktop:
+  - ROUPAS: um traje por time (parte de cima, de baixo, camiseta por baixo, mochila,
+    acessórios e TÊNIS com cor). Troca com o jogo aberto. Também os times clássicos /
+    All-Time (no fim da lista: lado branco e lado preto; o tênis por traje não vale para eles).
+  - QUADRA: troca a quadra do Blacktop (mods de quadra em quadras\<pasta>\).
+  - BOLA: qualquer uma das ~420 bolas do jogo, ou mods em bolas\<pasta>\.
+  - CRIAR ROUPA: monta trajes novos dentro do próprio menu, sem editar arquivo.
+Quadra e bola valem na próxima partida, sem reabrir o jogo.
+O botão "English" no menu troca o idioma.
+
+INSTALAÇÃO
+----------
+1. Extraia o .zip (botão direito > Extrair tudo).
+2. Dê dois cliques em "Instalar - Install.bat" e clique Instalar. Pronto: ele instala, cria o
+   atalho "NBA 2K26 + Blacktop Studio" na Ãrea de Trabalho e no Menu Iniciar, e aparece em
+   Configurações > Aplicativos (para desinstalar). Não precisa de administrador.
+   Para atualizar uma versão nova: faça o mesmo; seus trajes e escolhas são mantidos.
+   (Pode apagar a pasta extraída depois.)
+3. Deixe o jogo em JANELA ou TELA CHEIA SEM BORDAS (não "tela cheia exclusiva").
+4. Abra pelo atalho "NBA 2K26 + Blacktop Studio".
+   Na 1ª vez abre uma janela com a pasta do NBA 2K26 que o mod achou. Se estiver certa,
+   clique OK; se não, clique "Procurar..." e escolha a pasta que tem o NBA2K26.exe.
+   Sem instalar (modo portátil): "Jogar - Play.bat" direto da pasta extraída também funciona.
+5. Na janela da Steam escolha a opção SEM EAC. No modo com EAC o mod não faz nada.
+6. No jogo aperte F8. Espere "Pronto" na 1ª vez (~30 s).
+   Setas navegam, Enter escolhe, Espaço aplica, Tab troca de aba, Esc/F8 fecha.
+   No controle (Xbox ou compatível): Menu + Exibir juntos abre/fecha; direcional ou analógico
+   navega, A escolhe, B volta, X aplica/salva, LB/RB trocam de aba, Y troca o idioma.
+   (O jogo também recebe os botões do controle; abra o menu fora da partida.)
+7. Comece uma partida de Blacktop.
+
+Opcional (abrir junto com o jogo): Steam > NBA 2K26 > Propriedades > Opções de inicialização:
+   "%LOCALAPPDATA%\Programs\BlacktopStudio\runtime\pythonw.exe" -I "%LOCALAPPDATA%\Programs\BlacktopStudio\steam_launch.pyw" %command%
+(troque %LOCALAPPDATA% pelo caminho de verdade, ex.: C:\Users\<você>\AppData\Local).
+
+ARQUIVOS
+--------
+  trajes.json         os trajes (a aba Criar roupa grava aqui)
+  menu_config.json    qual traje cada time usa
+  ROUPAS_TODAS.html   lista de todas as 47 mil peças do jogo, com busca
+  TENIS.md            lista dos tênis (id) ; tenis_cores\<id>\ prévia das cores
+  quadras\, bolas\    coloque aqui mods de quadra/bola (uma pasta por mod)
+  runtime\            Python 3.14 (CPython, licença PSF) já embutido; não precisa instalar nada
+
+AVISOS
+------
+- O mod troca roupas e tênis na memória do jogo aberto (só no modo sem EAC). Por isso algum
+  antivírus pode dar falso positivo.
+- Não altera o .exe do jogo. Escreve só na pasta "mods" do jogo.
+- Para tirar tudo: Configurações > Aplicativos > Blacktop Studio > Desinstalar (ou o atalho
+  "Desinstalar" no Menu Iniciar). Ele volta o jogo ao original e pode guardar seus trajes.
+- Uso por sua conta e risco. Não use em modo online.

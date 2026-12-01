@@ -1,0 +1,2 @@
+Uma pasta por mod dentro de bolas\ (com o .iff dentro). Aparece no menu F8.
+One folder per mod inside bolas\ (with the .iff inside). It shows up in the F8 menu.

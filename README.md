@@ -22,7 +22,7 @@ Before the game: open the menu, select the team of the player you'll use and pic
 
 ### Install
 
-Download `BlacktopStudio_v1.0.zip` from [Releases](../../releases), extract it to a normal folder, set the game to windowed/borderless, run `Jogar - Play.bat` and pick the **no-EAC** option in Steam. Full steps in `README.txt`.
+Download `BlacktopStudio_v1.0.zip` from [Releases](../../releases), extract it to a normal folder and run `Instalar - Install.bat` (installs and adds a shortcut). Set the game to windowed/borderless, start it from the shortcut and pick the **no-EAC** option in Steam. Full steps in `README.txt`.
 
 ⚠️ Offline / no-EAC mode only. Do not use online. Use at your own risk. Not affiliated with 2K.
 
@@ -50,7 +50,7 @@ Antes da partida: abra o menu, escolha o time do jogador que você vai usar e es
 
 ### Instalação
 
-Baixe o `BlacktopStudio_v1.0.zip` em [Releases](../../releases), extraia numa pasta comum, deixe o jogo em janela ou tela cheia sem bordas, abra o `Jogar - Play.bat` e escolha a opção **sem EAC** na Steam. Passo a passo completo no `LEIA-ME.txt`.
+Baixe o `BlacktopStudio_v1.0.zip` em [Releases](../../releases), extraia numa pasta comum e abra o `Instalar - Install.bat` (instala e cria o atalho). Deixe o jogo em janela ou tela cheia sem bordas, abra pelo atalho e escolha a opção **sem EAC** na Steam. Passo a passo completo no `LEIA-ME.txt`.
 
 ⚠️ Só no modo offline / sem EAC. Não use online. Use por sua conta e risco. Sem ligação com a 2K.
 
@@ -64,6 +64,7 @@ I probably won't update this, so if any dev wants to make improvements, I'd be g
 - Texture override pattern learned from the Shadow Mayan uniform mod.
 - Blacktop clothing file discovery thanks to the "NBA Jerseys for Blacktop" mod.
 - Optional texture tools use 2K VenueLab (not included).
+- Bundled runtime: CPython (PSF license).
 - Developed with the help of Claude (Anthropic). / Desenvolvido com a ajuda do Claude (Anthropic).
 
 Licensed under GPL-3.0. NBA 2K26 is a trademark of Take-Two Interactive / 2K. Fan-made, non-commercial.
