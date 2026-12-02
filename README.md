@@ -2,6 +2,8 @@
 
 🇺🇸 **English**
 
+[![Blacktop Studio 2K26 - Trailer + Tutorial](https://img.youtube.com/vi/Qszmlc9rMvk/maxresdefault.jpg)](https://www.youtube.com/watch?v=Qszmlc9rMvk)
+
 An in-game menu (F8) to customize Blacktop in NBA 2K26 PC:
 - Outfits per team: top, bottom, undershirt, backpack, accessories and shoes with colorway — applies with the game running
 - Courts and balls (any from the game or mods) — set them before entering the Blacktop menu
