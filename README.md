@@ -58,8 +58,6 @@ Baixe o `BlacktopStudio_v1.0.zip` em [Releases](../../releases), extraia numa pa
 
 ---
 
-Provavelmente não vou atualizar isso, então se algum dev estiver disposto a fazer melhorias, fico grato!
-I probably won't update this, so if any dev wants to make improvements, I'd be grateful!
 
 ## Credits / Créditos
 
